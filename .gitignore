@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+.idea/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.iml
